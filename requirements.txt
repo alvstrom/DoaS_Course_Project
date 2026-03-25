@@ -1,0 +1,21 @@
+# Data Engineering & Database
+pyspark==3.5.0
+cassandra-driver
+
+
+# Data Science & Math
+pandas
+numpy
+
+scikit-learn
+
+# Experiment Tracking
+mlflow
+
+
+streamlit
+plotly
+
+
+# Kafka Integration
+kafka-python
